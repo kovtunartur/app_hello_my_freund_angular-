@@ -1,10 +1,13 @@
 {
   "name": "app-hello-my-freund-angular",
   "version": "0.0.0",
+  "homepage": ".",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
+    "predeploy": "npm run build", 
+    "deploy": "gh-pages -d dist/app_hello_my_freund_angular/browser",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "serve:ssr:app_hello_my_freund_angular": "node dist/app_hello_my_freund_angular/server/server.mjs"
@@ -42,6 +45,7 @@
     "@angular/compiler-cli": "^21.1.0",
     "@types/express": "^5.0.1",
     "@types/node": "^20.17.19",
+    "gh-pages": "^6.3.0",
     "jsdom": "^27.1.0",
     "typescript": "~5.9.2",
     "vitest": "^4.0.8"
